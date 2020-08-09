@@ -3,4 +3,6 @@ ARPtable을 감염시킨 후, Sender에서 보내는 패킷을 잡지 못하는 
 
 
 Virtual Box에선 network 탭에 들어가, '어댑터에 브리지'를 설정한 다음에, 고급 탭을 열어서 무작위 모드(Promiscuous mode)를 모두 허용으로 설정하면 해결 된다.
+
+
 ![image](https://user-images.githubusercontent.com/30318917/89736447-69a2f380-daa4-11ea-8ff5-e673ec073b12.png)
